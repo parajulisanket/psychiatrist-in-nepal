@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=\, initial-scale=1.0" />
+    <link rel="icon" href="./assets" type="image/png" />
+    <title>psychiatristinnepal</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- nav and page hero -->
+    <div class="mx-2">
+      <section
+        id="page-hero"
+        class="max-w-[101rem] mx-auto my-4 md:my-6 rounded-[20px] min-h-[55vh] relative flex flex-col justify-between text-white"
+      >
+        <!-- Background image + overlay -->
+        <div
+          class="absolute inset-0 rounded-[20px] overflow-hidden pointer-events-none bg-[#355244]"
+        >
+          <img
+            src="./assets/blog1.jpg"
+            alt="About Us"
+            class="absolute inset-0 w-full h-full object-cover object-top"
+          />
+
+          <!-- Green on the left fading to clear on the right -->
+          <div
+            class="absolute inset-0"
+            style="
+              background: linear-gradient(
+                90deg,
+                rgba(33, 56, 44, 0.85) 0%,
+                rgba(33, 56, 44, 0.55) 35%,
+                rgba(33, 56, 44, 0.15) 70%,
+                rgba(33, 56, 44, 0.05) 100%
+              );
+            "
+          ></div>
+        </div>
+
+        <!-- Sticky Navbar -->
+        <header
+          id="main-navbar"
+          class="sticky top-0 z-30 w-full border-b border-transparent rounded-t-[20px] transition-all duration-300"
+        >
+          <div
+            class="max-w-[85rem] mx-auto px-4 h-20 sm:h-28 flex items-center justify-between gap-4"
+          >
+            <!-- Logo -->
+            <a
+              href="/index.html"
+              class="flex items-center gap-2.5 shrink-0 group"
+            >
+              <span
+                class="text-[22px] sm:text-[28px] font-semibold tracking-tight text-white leading-none"
+                style="font-family: var(--font-heading)"
+                >Psychiatrist In Nepal</span
+              >
+            </a>
+
+            <!-- Nav Links -->
+            <nav
+              class="hidden lg:flex items-center gap-7 text-[16px] font-normal leading-[19px] text-[#ffffff]"
+            >
+              <a href="/index.html" class="hover:text-[#e9fff4] transition"
+                >Home</a
+              >
+              <a href="/about.html" class="hover:text-[#e9fff4] transition"
+                >About</a
+              >
+              <a href="/services.html" class="hover:text-[#e9fff4] transition"
+                >Services</a
+              >
+              <a href="/blogs.html" class="hover:text-[#e9fff4] transition"
+                >Blogs</a
+              >
+              <a href="/contact.html" class="hover:text-[#e9fff4] transition"
+                >Contact</a
+              >
+            </nav>
+
+            <!-- Header CTA & Mobile Menu Trigger -->
+            <div class="flex items-center gap-2 shrink-0">
+              <div class="hidden sm:block">
+                <a href="/booking.html" class="btn-primary btn-primary--sm">
+                  <span class="btn-text">Book An Appointment</span>
+                  <span class="btn-icon">
+                    <svg
+                      class="btn-arrow"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M4 12h16M14 6l6 6-6 6" />
+                    </svg>
+                  </span>
+                </a>
+              </div>
+
+              <button
+                id="menu-btn"
+                type="button"
+                aria-label="Toggle Menu"
+                aria-expanded="false"
+                aria-controls="mobile-menu"
+                class="lg:hidden p-2.5 rounded-lg text-white hover:bg-white/10 transition"
+              >
+                <i id="icon-hamburger" class="ph ph-list text-2xl"></i>
+                <i id="icon-close" class="ph ph-x text-2xl hidden"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Mobile Dropdown -->
+          <div
+            id="mobile-menu"
+            class="hidden lg:hidden px-5 sm:px-6 py-5 space-y-3 bg-[#1f3a2d]/95 backdrop-blur-md border-t border-white/10 text-[15px] font-medium text-white/95 rounded-b-[16px]"
+          >
+            <a
+              href="/index.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+              >Home</a
+            >
+            <a
+              href="/about.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+              >About Us</a
+            >
+            <a
+              href="/services.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+              >Mental Health Services</a
+            >
+            <a
+              href="/blogs.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+              >Mental Health Blogs</a
+            >
+            <a
+              href="/contact.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+              >Contact</a
+            >
+            <div class="pt-3">
+              <a
+                href="tel:+9779800000000"
+                class="btn-primary btn-primary--sm w-full"
+              >
+                <span class="btn-text">Click to Call</span>
+                <span class="btn-icon">
+                  <svg
+                    class="btn-arrow"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16M14 6l6 6-6 6" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </header>
+
+        <!-- Page title + breadcrumb -->
+        <div
+          class="relative z-10 flex-1 flex flex-col items-center justify-between px-4 pt-6 pb-6 sm:pb-8"
+        >
+          <!-- Title (centred in the free space) -->
+          <div class="flex-1 flex items-center">
+            <h1
+              class="normal-case text-center text-6xl sm:text-8xl font-thin leading-[1] tracking-tight text-white"
+              style="font-family: var(--font-heading)"
+            >
+              Contact Us
+            </h1>
+          </div>
+
+          <!-- Breadcrumb -->
+          <nav aria-label="Breadcrumb">
+            <ol
+              class="inline-flex items-center gap-3 rounded-full border border-white/30 bg-black/10 backdrop-blur-sm px-6 py-1.5 text-[14px] font-medium"
+            >
+              <li>
+                <a href="/index.html" class="hover:text-[#ebd979] transition"
+                  >Home</a
+                >
+              </li>
+              <li aria-hidden="true" class="text-white">·</li>
+              <li aria-current="page">Contact Us</li>
+            </ol>
+          </nav>
+        </div>
+      </section>
+    </div>
+
+    <!-- contact -->
+    <section class="max-w-[101rem] mx-auto px-5 sm:px-6 py-16 sm:py-24">
+      <div
+        class="max-w-[85rem] mx-auto grid lg:grid-cols-[1fr_1.1fr] gap-12 lg:gap-20 items-stretch"
+      >
+        <!-- LEFT: heading + contact details -->
+        <div>
+          <!-- Eyebrow -->
+          <div class="inline-flex items-center gap-3 mb-8 sm:mb-10">
+            <span
+              class="w-11 h-11 rounded-full bg-white grid place-items-center"
+            >
+              <i class="ph-fill ph-flower-lotus text-xl text-[#a3d68a]"></i>
+            </span>
+            <span class="text-[16px] font-medium text-black">Get In Touch</span>
+          </div>
+
+          <!-- Heading -->
+          <h2
+            class="normal-case max-w-xl text-5xl sm:text-6xl lg:text-[80px] font-thin leading-[1.02] tracking-tight text-[#355244] mb-10"
+            style="font-family: var(--font-heading)"
+          >
+            Let's talk about next journey
+          </h2>
+
+          <!-- Visit us -->
+          <div>
+            <p class="text-[16px] font-medium text-[#899790] mb-2">Visit us</p>
+            <p class="text-[18px] font-medium text-black">
+              Lagankhel, Lalitpur, Nepal
+            </p>
+          </div>
+          <hr class="hr-dotted text-[#899790]/50 my-6" />
+
+          <!-- Phone us -->
+          <div>
+            <p class="text-[16px] font-medium text-[#899790] mb-2">Phone us</p>
+            <div class="grid sm:grid-cols-2 gap-3 sm:gap-6">
+              <a
+                href="tel:+9779851096229"
+                class="text-[18px] font-medium text-black hover:text-[#355244] transition"
+              >
+                +977 985 109 6229
+              </a>
+              <a
+                href="tel:+9779765024111"
+                class="text-[18px] font-medium text-black hover:text-[#355244] transition"
+              >
+                +977 976 502 4111
+              </a>
+            </div>
+          </div>
+          <hr class="hr-dotted text-[#899790]/50 my-6" />
+
+          <!-- Email + working time -->
+          <div class="grid sm:grid-cols-2 gap-8 sm:gap-6">
+            <div>
+              <p class="text-[16px] font-medium text-[#899790] mb-2">
+                Email us
+              </p>
+              <a
+                href="mailto:kenisonshr@gmail.com"
+                class="text-[18px] font-medium text-black hover:text-[#355244] transition break-all"
+              >
+                kenisonshr@gmail.com
+              </a>
+            </div>
+            <div>
+              <p class="text-[16px] font-medium text-[#899790] mb-2">
+                Working time (Sun – Fri)
+              </p>
+              <p class="text-[18px] font-medium text-black">
+                10:00 am – 05:00 pm
+              </p>
+            </div>
+          </div>
+          <hr class="hr-dotted text-[#899790]/50 mt-6" />
+        </div>
+
+        <!-- RIGHT: form card -->
+        <div class="rounded-[32px] bg-white px-8 py-10 flex flex-col">
+          <h3
+            class="normal-case text-[40px] sm:text-[56px] font-thin leading-none tracking-tight text-[#355244] mb-8"
+            style="font-family: var(--font-heading)"
+          >
+            Leave a message
+          </h3>
+
+          <form action="#" method="post" class="flex-1 flex flex-col gap-5">
+            <!-- was space-y-6 -->
+            <!-- Name -->
+            <div>
+              <label
+                for="cf-name"
+                class="block text-[16px] font-medium text-black mb-2"
+                >Your Name *</label
+              >
+              <input
+                id="cf-name"
+                name="name"
+                type="text"
+                required
+                placeholder="Full name"
+                class="w-full rounded-full bg-[#f6f6f6] px-6 sm:px-8 py-4 sm:py-5 text-[16px] text-normal placeholder-[#899790] outline-none border border-transparent focus:border-[#a3d68a] focus:bg-white transition"
+              />
+            </div>
+
+            <!-- Email + phone -->
+            <div class="grid sm:grid-cols-2 gap-6">
+              <div>
+                <label
+                  for="cf-email"
+                  class="block text-[16px] font-medium text-black mb-2"
+                  >Email *</label
+                >
+                <input
+                  id="cf-email"
+                  name="email"
+                  type="email"
+                  required
+                  placeholder="name@example.com"
+                  class="w-full rounded-full bg-[#f6f6f6] px-6 sm:px-8 py-4 sm:py-5 text-[17px] text-normal placeholder-[#899790] outline-none border border-transparent focus:border-[#a3d68a] focus:bg-white transition"
+                />
+              </div>
+              <div>
+                <label
+                  for="cf-phone"
+                  class="block text-[16px] font-medium text-black mb-2"
+                  >Phone Number *</label
+                >
+                <input
+                  id="cf-phone"
+                  name="phone"
+                  type="tel"
+                  required
+                  placeholder="000-000-000"
+                  class="w-full rounded-full bg-[#f6f6f6] px-6 sm:px-8 py-4 sm:py-5 text-[16px] text-normal placeholder-[#899790] outline-none border border-transparent focus:border-[#a3d68a] focus:bg-white transition"
+                />
+              </div>
+            </div>
+
+            <!-- Message (grows to fill the leftover height) -->
+            <div class="flex-1 flex flex-col">
+              <!-- added flex-1 flex flex-col -->
+              <label
+                for="cf-message"
+                class="block text-[16px] font-medium text-black mb-2"
+                >Message</label
+              >
+              <textarea
+                id="cf-message"
+                name="message"
+                placeholder="Write message..."
+                class="flex-1 min-h-[140px] resize-none rounded-[28px] bg-[#f6f6f6] px-6 sm:px-8 py-5 text-[16px] text-normal placeholder-[#899790] outline-none border border-transparent focus:border-[#a3d68a] focus:bg-white transition"
+              ></textarea>
+              <!-- was rows="5" resize-y; now flex-1 min-h-[140px] resize-none -->
+            </div>
+
+            <!-- Submit -->
+            <button
+              type="submit"
+              class="group w-full flex items-center justify-between rounded-full bg-[#e9da79] pl-7 sm:pl-10 pr-2 py-1 text-[16px] sm:text-[18px] font-medium text-black transition hover:bg-[#e2d160]"
+            >
+              <span>Book Appointment</span>
+              <span
+                class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white grid place-items-center transition-transform duration-300 group-hover:translate-x-0.5"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16M14 6l6 6-6 6" />
+                </svg>
+              </span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <div class="mx-2">
+      <footer
+        class="max-w-[101rem] mx-auto my-4 md:my-6 rounded-[20px] relative overflow-hidden bg-[#355244] text-white"
+      >
+        <!-- Top photo that fades into solid green -->
+        <div
+          class="absolute inset-x-0 top-0 h-[560px] sm:h-[760px] pointer-events-none"
+        >
+          <img
+            src="./assets/contact.jpeg"
+            alt=""
+            class="w-full h-full object-cover object-top"
+          />
+          <div
+            class="absolute inset-0"
+            style="
+              background: linear-gradient(
+                to bottom,
+                rgba(53, 82, 68, 0.55) 0%,
+                rgba(53, 82, 68, 0.8) 55%,
+                #355244 100%
+              );
+            "
+          ></div>
+        </div>
+
+        <div class="relative z-10 max-w-[85rem] mx-auto px-5 sm:px-6">
+          <!-- BOOKING CTA -->
+          <div
+            class="pt-20 sm:pt-32 pb-20 sm:pb-32 text-center flex flex-col items-center"
+          >
+            <span class="text-[16px] font-medium text-[#ebd979] mb-4"
+              >Share. Understand. Heal.</span
+            >
+
+            <h2
+              class="normal-case max-w-3xl text-4xl sm:text-6xl lg:text-[76px] font-thin leading-[1.02] tracking-tight text-white mb-6"
+              style="font-family: var(--font-heading)"
+            >
+              Book a free 15-minute consultation today
+            </h2>
+
+            <p class="max-w-md text-[16px] leading-[1.55] text-white mb-8">
+              Psychotherapy is a profound experience that helps individuals make
+              lasting life changes.
+            </p>
+
+            <a href="/booking.html" class="btn-primary">
+              <span class="btn-text">Book Now</span>
+              <span class="btn-icon">
+                <svg
+                  class="btn-arrow"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16M14 6l6 6-6 6" />
+                </svg>
+              </span>
+            </a>
+          </div>
+
+          <!-- FOOTER MAIN -->
+          <hr class="hr-dotted text-[#899790]/60" />
+          <div
+            class="py-12 sm:py-16 grid gap-12 lg:grid-cols-[1fr_1.2fr_auto] lg:gap-16"
+          >
+            <!-- Logo + contact -->
+            <div class="flex flex-col justify-between gap-10">
+              <a href="/index.html" class="flex items-center gap-2.5 w-fit">
+                <i
+                  class="ph-fill ph-flower-lotus text-3xl sm:text-4xl text-[#a3d68a]"
+                ></i>
+                <span
+                  class="text-[24px] sm:text-[28px] font-semibold tracking-tight text-white leading-none"
+                  style="font-family: var(--font-heading)"
+                  >Psychiatrist In Nepal</span
+                >
+              </a>
+
+              <div>
+                <a
+                  href="tel:+9779800000000"
+                  class="block text-[28px] sm:text-[34px] font-medium text-[#ebd979] leading-tight hover:opacity-80 transition"
+                >
+                  +977 980 000 0000
+                </a>
+                <a
+                  href="mailto:hello@psychiatristinnepal.com"
+                  class="block mt-2 text-[18px] sm:text-[20px] text-white hover:text-[#a3d68a] transition"
+                >
+                  hello@psychiatristinnepal.com
+                </a>
+              </div>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="max-w-md">
+              <h3
+                class="normal-case text-[26px] sm:text-[36px] max-w-sm font-thin leading-[1.1] tracking-tight text-white mb-8 sm:mb-14"
+                style="font-family: var(--font-heading)"
+              >
+                Subscribe our newsletter <br />
+                to get latest updates
+              </h3>
+
+              <form
+                action="#"
+                method="post"
+                class="flex items-center gap-2 rounded-full border border-white/20 bg-white/5 p-1.5 pl-6 focus-within:border-white/50 transition"
+              >
+                <input
+                  type="email"
+                  required
+                  placeholder="Enter your email..."
+                  class="flex-1 min-w-0 bg-transparent text-[15px] text-white placeholder-white outline-none"
+                />
+                <button
+                  type="submit"
+                  aria-label="Subscribe"
+                  class="shrink-0 w-11 h-11 rounded-full bg-[#ebd979] text-black grid place-items-center transition-transform duration-300 hover:scale-105"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16M14 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </form>
+
+              <p class="mt-4 text-[16px] text-white/60">
+                By subscribing, you accept
+                <a
+                  href="/privacy.html"
+                  class="underline hover:text-white transition"
+                  >Privacy Policy</a
+                >
+              </p>
+            </div>
+
+            <!-- Links -->
+            <div
+              class="grid grid-cols-2 gap-x-12 sm:gap-x-16 gap-y-3 text-[16px] content-start"
+            >
+              <ul class="space-y-3.5">
+                <li>
+                  <a href="/index.html" class="hover:text-[#a3d68a] transition"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <a href="/about.html" class="hover:text-[#a3d68a] transition"
+                    >About</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/services.html"
+                    class="hover:text-[#a3d68a] transition"
+                    >Services</a
+                  >
+                </li>
+                <li>
+                  <a href="/blogs.html" class="hover:text-[#a3d68a] transition"
+                    >Blogs</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/contact.html"
+                    class="hover:text-[#a3d68a] transition"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+              <ul class="space-y-3.5">
+                <li>
+                  <a
+                    href="/index.html#testimonials"
+                    class="hover:text-[#a3d68a] transition"
+                    >Testimonials</a
+                  >
+                </li>
+                <li>
+                  <a href="/faqs.html" class="hover:text-[#a3d68a] transition"
+                    >FAQs</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/booking.html"
+                    class="hover:text-[#a3d68a] transition"
+                    >Book Appointment</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/privacy.html"
+                    class="hover:text-[#a3d68a] transition"
+                    >Privacy Policy</a
+                  >
+                </li>
+                <li>
+                  <a href="/terms.html" class="hover:text-[#a3d68a] transition"
+                    >Terms</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!--  BOTTOM BAR -->
+          <hr class="hr-dotted text-[#899790]/60" />
+          <div
+            class="py-6 sm:py-8 flex flex-col items-center gap-6 text-center lg:grid lg:grid-cols-3 lg:items-center lg:text-left"
+          >
+            <!-- Left: copyright -->
+            <p class="text-[15px] text-white/70 lg:justify-self-start">
+              © 2026 <span class="text-white">Dr. Kenison Shrestha</span>. All
+              rights reserved.
+            </p>
+
+            <!-- Center: social -->
+            <div class="flex items-center gap-2.5 lg:justify-self-center">
+              <a
+                href="#"
+                aria-label="Instagram"
+                class="w-12 h-12 rounded-full bg-white/10 grid place-items-center text-xl text-white/70 hover:bg-[#ebd979] hover:text-black transition"
+              >
+                <i class="ph ph-instagram-logo"></i>
+              </a>
+              <a
+                href="#"
+                aria-label="X"
+                class="w-12 h-12 rounded-full bg-white/10 grid place-items-center text-xl text-white/70 hover:bg-[#ebd979] hover:text-black transition"
+              >
+                <i class="ph ph-x-logo"></i>
+              </a>
+              <a
+                href="#"
+                aria-label="YouTube"
+                class="w-12 h-12 rounded-full bg-white/10 grid place-items-center text-xl text-white/70 hover:bg-[#ebd979] hover:text-black transition"
+              >
+                <i class="ph-fill ph-youtube-logo"></i>
+              </a>
+              <a
+                href="#"
+                aria-label="Facebook"
+                class="w-12 h-12 rounded-full bg-white/10 grid place-items-center text-xl text-white/70 hover:bg-[#ebd979] hover:text-black transition"
+              >
+                <i class="ph-fill ph-facebook-logo"></i>
+              </a>
+            </div>
+
+            <!-- Right: developed by -->
+            <div class="lg:justify-self-end">
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener"
+                class="flex items-center gap-3 text-[14px] text-white/70 hover:text-white transition"
+              >
+                <span>Developed by</span>
+                <img
+                  src="./assets/White-Logo.png"
+                  alt="Developer"
+                  class="h-7 w-auto object-contain"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Back to top -->
+    <button
+      id="back-to-top"
+      type="button"
+      aria-label="Back to top"
+      class="fixed bottom-5 right-5 z-40 w-12 h-12 rounded-xl bg-[#a3d68a] text-[#355244] grid place-items-center shadow-lg opacity-0 pointer-events-none translate-y-3 transition-all duration-300"
+    >
+      <i class="ph-bold ph-arrow-up text-xl"></i>
+    </button>
+
+    <!-- scripts -->
+    <script src="./scripts/menu.js"></script>
+    <script src="./scripts/index.js"></script>
+    <script src="./scripts/testimonials.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1084 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=\, initial-scale=1.0" />
+    <link rel="icon" href="./assets" type="image/png" />
+    <title>psychiatristinnepal</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- nav and page hero -->
+    <div class="mx-2">
+      <section
+        id="page-hero"
+        class="max-w-[101rem] mx-auto my-4 md:my-6 rounded-[20px] min-h-[55vh] relative flex flex-col justify-between text-white"
+      >
+        <!-- Background image + overlay -->
+        <div
+          class="absolute inset-0 rounded-[20px] overflow-hidden pointer-events-none bg-[#355244]"
+        >
+          <img
+            src="./assets/blog3.jpg"
+            alt="About Us"
+            class="absolute inset-0 w-full h-full object-cover object-top"
+          />
+
+          <!-- Green on the left fading to clear on the right -->
+          <div
+            class="absolute inset-0"
+            style="
+              background: linear-gradient(
+                90deg,
+                rgba(33, 56, 44, 0.85) 0%,
+                rgba(33, 56, 44, 0.55) 35%,
+                rgba(33, 56, 44, 0.15) 70%,
+                rgba(33, 56, 44, 0.05) 100%
+              );
+            "
+          ></div>
+        </div>
+
+        <!-- Sticky Navbar -->
+        <header
+          id="main-navbar"
+          class="sticky top-0 z-30 w-full border-b border-transparent rounded-t-[20px] transition-all duration-300"
+        >
+          <div
+            class="max-w-[85rem] mx-auto px-4 h-20 sm:h-28 flex items-center justify-between gap-4"
+          >
+            <!-- Logo -->
+            <a
+              href="/index.html"
+              class="flex items-center gap-2.5 shrink-0 group"
+            >
+              <span
+                class="text-[22px] sm:text-[28px] font-semibold tracking-tight text-white leading-none"
+                style="font-family: var(--font-heading)"
+                >Psychiatrist In Nepal</span
+              >
+            </a>
+
+            <!-- Nav Links -->
+            <nav
+              class="hidden lg:flex items-center gap-7 text-[16px] font-normal leading-[19px] text-[#ffffff]"
+            >
+              <a href="/index.html" class="hover:text-[#e9fff4] transition"
+                >Home</a
+              >
+              <a href="/about.html" class="hover:text-[#e9fff4] transition"
+                >About</a
+              >
+              <a href="/services.html" class="hover:text-[#e9fff4] transition"
+                >Services</a
+              >
+              <a href="/blogs.html" class="hover:text-[#e9fff4] transition"
+                >Blogs</a
+              >
+              <a href="/contact.html" class="hover:text-[#e9fff4] transition"
+                >Contact</a
+              >
+            </nav>
+
+            <!-- Header CTA & Mobile Menu Trigger -->
+            <div class="flex items-center gap-2 shrink-0">
+              <div class="hidden sm:block">
+                <a href="/booking.html" class="btn-primary btn-primary--sm">
+                  <span class="btn-text">Book An Appointment</span>
+                  <span class="btn-icon">
+                    <svg
+                      class="btn-arrow"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M4 12h16M14 6l6 6-6 6" />
+                    </svg>
+                  </span>
+                </a>
+              </div>
+
+              <button
+                id="menu-btn"
+                type="button"
+                aria-label="Toggle Menu"
+                aria-expanded="false"
+                aria-controls="mobile-menu"
+                class="lg:hidden p-2.5 rounded-lg text-white hover:bg-white/10 transition"
+              >
+                <i id="icon-hamburger" class="ph ph-list text-2xl"></i>
+                <i id="icon-close" class="ph ph-x text-2xl hidden"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Mobile Dropdown -->
+          <div
+            id="mobile-menu"
+            class="hidden lg:hidden px-5 sm:px-6 py-5 space-y-3 bg-[#1f3a2d]/95 backdrop-blur-md border-t border-white/10 text-[15px] font-medium text-white/95 rounded-b-[16px]"
+          >
+            <a
+              href="/index.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+              >Home</a
+            >
+            <a
+              href="/about.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+              >About Us</a
+            >
+            <a
+              href="/services.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+              >Mental Health Services</a
+            >
+            <a
+              href="/blogs.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+              >Mental Health Blogs</a
+            >
+            <a
+              href="/contact.html"
+              class="mobile-link block py-1.5 hover:text-[#e9fff4] transition"
+              >Contact</a
+            >
+            <div class="pt-3">
+              <a
+                href="tel:+9779800000000"
+                class="btn-primary btn-primary--sm w-full"
+              >
+                <span class="btn-text">Click to Call</span>
+                <span class="btn-icon">
+                  <svg
+                    class="btn-arrow"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16M14 6l6 6-6 6" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </header>
+
+        <!-- Page title + breadcrumb -->
+        <div
+          class="relative z-10 flex-1 flex flex-col items-center justify-between px-4 pt-6 pb-6 sm:pb-8"
+        >
+          <!-- Title (centred in the free space) -->
+          <div class="flex-1 flex items-center">
+            <h1
+              class="normal-case text-center text-6xl sm:text-8xl font-thin leading-[1] tracking-tight text-white"
+              style="font-family: var(--font-heading)"
+            >
+              About Us
+            </h1>
+          </div>
+
+          <!-- Breadcrumb -->
+          <nav aria-label="Breadcrumb">
+            <ol
+              class="inline-flex items-center gap-3 rounded-full border border-white/30 bg-black/10 backdrop-blur-sm px-6 py-1.5 text-[14px] font-medium"
+            >
+              <li>
+                <a href="/index.html" class="hover:text-[#ebd979] transition"
+                  >Home</a
+                >
+              </li>
+              <li aria-hidden="true" class="text-white">·</li>
+              <li aria-current="page">About Us</li>
+            </ol>
+          </nav>
+        </div>
+      </section>
+    </div>
+
+    <!-- about -->
+    <section class="max-w-[101rem] mx-auto px-5 sm:px-6 py-16 sm:py-24">
+      <div class="max-w-[75rem] mx-auto px-4">
+        <!-- Eyebrow -->
+        <div class="inline-flex items-center gap-3 mb-6 sm:mb-8">
+          <span class="w-11 h-11 rounded-full bg-white grid place-items-center">
+            <i class="ph-fill ph-flower-lotus text-xl text-[#a3d68a]"></i>
+          </span>
+          <span class="text-[16px] font-medium text-black"
+            >About Psychiatrist In Nepal</span
+          >
+        </div>
+
+        <!-- Heading -->
+        <h2
+          class="normal-case max-w-5xl text-4xl sm:text-6xl lg:text-[84px] font-thin leading-[1.02] tracking-tight text-[#355244] mb-12 md:mb-20"
+          style="font-family: var(--font-heading)"
+        >
+          A consultant psychiatrist <br />
+          in Kathmandu, in service <br />
+          of your mind
+        </h2>
+
+        <div class="grid lg:grid-cols-[1.1fr_1fr] gap-12 lg:gap-20 items-start">
+          <!-- LEFT -->
+          <div>
+            <p
+              class="text-[18px] sm:text-[18px] leading-[1.45] text-[#355244] max-w-xl mb-12 sm:mb-14"
+            >
+              Dr. Kenison Shrestha (MBBS, MD) provides compassionate,
+              confidential psychiatric care for teenagers, adults, couples and
+              families facing anxiety, depression, stress, sleep problems and
+              more.
+            </p>
+
+            <!-- Vision + Mission -->
+            <div class="grid sm:grid-cols-[1fr_auto_1fr] gap-10 sm:gap-0">
+              <!-- Vision -->
+              <div>
+                <i class="ph-fill ph-brain text-4xl text-[#a3d68a]"></i>
+                <h3
+                  class="normal-case mt-6 mb-3 text-[22px] sm:text-[26px] font-thin leading-tight tracking-tight text-[#355244]"
+                  style="font-family: var(--font-heading)"
+                >
+                  Our Vision
+                </h3>
+                <p class="text-[14px] leading-[1.6] text-[#355244]">
+                  To be a trusted name in mental health care in Nepal, where
+                  everyone can seek help without fear or stigma.
+                </p>
+              </div>
+
+              <!-- Divider: horizontal on mobile -->
+              <div class="sm:hidden">
+                <hr class="hr-dotted text-[#899790]/60" />
+              </div>
+
+              <!-- Divider: vertical on sm and up -->
+              <div class="hidden sm:flex px-10">
+                <div
+                  class="hr-dotted hr-dotted--vertical text-[#899790]/60"
+                ></div>
+              </div>
+
+              <!-- Mission -->
+              <div>
+                <i class="ph-fill ph-chats-circle text-4xl text-[#a3d68a]"></i>
+                <h3
+                  class="normal-case mt-6 mb-3 text-[22px] sm:text-[26px] font-thin leading-tight tracking-tight text-[#355244]"
+                  style="font-family: var(--font-heading)"
+                >
+                  Our Mission
+                </h3>
+                <p class="text-[14px] leading-[1.6] text-[#355244]">
+                  To listen with empathy and treat with evidence-based care, so
+                  every patient can live a calmer, healthier and more fulfilling
+                  life.
+                </p>
+              </div>
+            </div>
+
+            <!-- Moving dotted line -->
+            <hr class="hr-dotted text-[#899790]/60 mt-12 sm:mt-14" />
+
+            <!-- Tagline + button -->
+            <div class="mt-6 flex flex-wrap items-center justify-between gap-6">
+              <p class="text-[16px] font-medium text-black">
+                Be kind to your mind.
+              </p>
+              <a href="/booking.html" class="btn-primary btn-primary--sm">
+                <span class="btn-text">Book A Consultation</span>
+                <span class="btn-icon">
+                  <svg
+                    class="btn-arrow"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16M14 6l6 6-6 6" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <!-- RIGHT: photo in white frame -->
+          <div class="p-2 rounded-[32px] h-[490px]">
+            <img
+              src="./assets/blog-11.jpg"
+              alt="Dr. Kenison Shrestha with a patient"
+              class="w-full h-full rounded-[26px] object-cover object-center border-[6px] border-white"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- mission and values -->
+    <div class="mx-2">
+      <section
+        class="max-w-[101rem] mx-auto my-4 md:my-6 rounded-[20px] relative text-white overflow-hidden bg-[#3a5246]"
+      >
+        <!-- Leaf overlay (top right, bleeds off the edge) -->
+        <img
+          src="./assets/h1-img-testi.png"
+          alt=""
+          aria-hidden="true"
+          class="absolute -right-[250px] -top-[250px] w-[55%] sm:w-[40%] lg:w-[45%] max-w-[860px] scale-y-[-1] pointer-events-none select-none opacity-70 lg:opacity-100"
+        />
+
+        <div
+          class="relative z-10 max-w-[85rem] mx-auto px-5 sm:px-6 py-16 sm:py-24"
+        >
+          <!-- Eyebrow -->
+          <div class="inline-flex items-center gap-3 mb-6 sm:mb-8">
+            <span
+              class="w-11 h-11 rounded-full bg-white grid place-items-center"
+            >
+              <i class="ph-fill ph-flower-lotus text-xl text-[#a3d68a]"></i>
+            </span>
+            <span class="text-[16px] font-semibold text-white"
+              >Core Values</span
+            >
+          </div>
+
+          <!-- Heading -->
+          <h2
+            class="normal-case max-w-4xl text-4xl sm:text-6xl lg:text-[80px] font-thin leading-[1.02] tracking-tight text-white mb-14 sm:mb-20"
+            style="font-family: var(--font-heading)"
+          >
+            Our goal is to ensure that everyone has access to high-quality
+            mental health care
+          </h2>
+
+          <div class="grid lg:grid-cols-[18rem_1fr] gap-10 lg:gap-14">
+            <!-- LEFT: counter + tabs -->
+            <div class="flex flex-col justify-between gap-10 lg:gap-0">
+              <!-- Counter + moving dotted line -->
+              <div class="flex items-center gap-4">
+                <span
+                  id="cv-counter"
+                  class="shrink-0 text-[12px] font-semibold tabular-nums"
+                  >01 / 03</span
+                >
+                <hr class="hr-dotted min-w-0 flex-1 text-white/40" />
+              </div>
+
+              <!-- Tabs -->
+              <div
+                class="flex flex-col gap-1"
+                role="tablist"
+                aria-label="Core values"
+              >
+                <button
+                  data-cv-tab
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                  class="cv-tab is-active w-fit text-left normal-case text-[32px] sm:text-[40px] font-thin leading-[1.25] tracking-tight"
+                  style="font-family: var(--font-heading)"
+                >
+                  Mission
+                </button>
+                <button
+                  data-cv-tab
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  class="cv-tab w-fit text-left normal-case text-[32px] sm:text-[40px] font-thin leading-[1.25] tracking-tight"
+                  style="font-family: var(--font-heading)"
+                >
+                  Target
+                </button>
+                <button
+                  data-cv-tab
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  class="cv-tab w-fit text-left normal-case text-[32px] sm:text-[40px] font-thin leading-[1.25] tracking-tight"
+                  style="font-family: var(--font-heading)"
+                >
+                  Values
+                </button>
+              </div>
+            </div>
+
+            <!-- RIGHT: white card -->
+            <div
+              class="rounded-[32px] bg-white p-1.5 grid md:grid-cols-2 overflow-hidden lg:min-h-[480px]"
+            >
+              <!-- Images (stacked) -->
+              <div
+                class="relative min-h-[280px] md:min-h-full rounded-[26px] overflow-hidden"
+              >
+                <img
+                  data-cv-img
+                  src="./assets/blog-11.jpg"
+                  alt="Our mission"
+                  class="cv-img is-active absolute inset-0 w-full h-full object-cover"
+                />
+                <img
+                  data-cv-img
+                  src="./assets/blog-12.jpg"
+                  alt="Our target"
+                  class="cv-img absolute inset-0 w-full h-full object-cover"
+                />
+                <img
+                  data-cv-img
+                  src="./assets/blog-13.jpg"
+                  alt="Our values"
+                  class="cv-img absolute inset-0 w-full h-full object-cover"
+                />
+              </div>
+
+              <!-- Text (stacked) -->
+              <div
+                class="grid items-center px-7 sm:px-10 lg:px-14 py-10 overflow-hidden"
+              >
+                <div
+                  data-cv-text
+                  class="cv-text is-active col-start-1 row-start-1"
+                >
+                  <div class="text-[15px] font-medium text-[#899790] mb-5">
+                    Our Mission
+                  </div>
+                  <p
+                    class="text-[20px] sm:text-[24px] leading-[1.45] text-[#355244]"
+                  >
+                    To provide compassionate, confidential and evidence-based
+                    psychiatric care that helps every patient heal, grow and
+                    live a more balanced life.
+                  </p>
+                </div>
+
+                <div data-cv-text class="cv-text col-start-1 row-start-1">
+                  <div class="text-[15px] font-medium text-[#899790] mb-5">
+                    Our Target
+                  </div>
+                  <p
+                    class="text-[20px] sm:text-[24px] leading-[1.45] text-[#355244]"
+                  >
+                    To make quality mental health care easy to reach in Nepal
+                    for teenagers, adults, couples and families by reducing
+                    stigma and offering timely, affordable support.
+                  </p>
+                </div>
+
+                <div data-cv-text class="cv-text col-start-1 row-start-1">
+                  <div class="text-[15px] font-medium text-[#899790] mb-5">
+                    Our Values
+                  </div>
+                  <p
+                    class="text-[20px] sm:text-[24px] leading-[1.45] text-[#355244]"
+                  >
+                    Empathy, confidentiality, respect and professionalism guide
+                    every consultation. We listen first, explain clearly and
+                    treat every person with dignity.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- journey / counters -->
+    <section class="max-w-[101rem] mx-auto px-5 sm:px-6 py-16 sm:py-24">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-2 gap-y-12 lg:grid-cols-[1fr_auto_1fr_auto_1fr_auto_1fr] lg:gap-y-0"
+      >
+        <!-- Stat 1 -->
+        <div class="text-center lg:py-8 px-4">
+          <div
+            class="text-[56px] sm:text-[72px] lg:text-[88px] font-thin leading-none tracking-tight text-[#355244] tabular-nums"
+            style="font-family: var(--font-heading)"
+          >
+            <span data-count="25" data-suffix="+">0</span>
+          </div>
+          <p class="mt-1 text-[15px] font-medium text-[#899790]">
+            Years Of Experience
+          </p>
+        </div>
+
+        <!-- Divider (desktop only) -->
+        <div class="hidden lg:flex">
+          <div class="hr-dotted hr-dotted--vertical text-[#899790]/30"></div>
+        </div>
+
+        <!-- Stat 2 -->
+        <div class="text-center lg:py-8 px-4">
+          <div
+            class="text-[56px] sm:text-[72px] lg:text-[88px] font-thin leading-none tracking-tight text-[#355244] tabular-nums"
+            style="font-family: var(--font-heading)"
+          >
+            <span data-count="3" data-suffix="K+">0</span>
+          </div>
+          <p class="mt-1 text-[15px] font-medium text-[#899790]">
+            Cases Successfully Resolved
+          </p>
+        </div>
+
+        <!-- Divider (desktop only) -->
+        <div class="hidden lg:flex">
+          <div class="hr-dotted hr-dotted--vertical text-[#899790]/30"></div>
+        </div>
+
+        <!-- Stat 3 -->
+        <div class="text-center lg:py-8 px-4">
+          <div
+            class="text-[56px] sm:text-[72px] lg:text-[88px] font-thin leading-none tracking-tight text-[#355244] tabular-nums"
+            style="font-family: var(--font-heading)"
+          >
+            <span data-count="20" data-suffix="K+">0</span>
+          </div>
+          <p class="mt-1 text-[15px] font-medium text-[#899790]">
+            Hours Of Therapy Sessions Data
+          </p>
+        </div>
+
+        <!-- Divider (desktop only) -->
+        <div class="hidden lg:flex">
+          <div class="hr-dotted hr-dotted--vertical text-[#899790]/30"></div>
+        </div>
+
+        <!-- Stat 4 -->
+        <div class="text-center lg:py-8 px-4">
+          <div
+            class="text-[56px] sm:text-[72px] lg:text-[88px] font-thin leading-none tracking-tight text-[#355244] tabular-nums"
+            style="font-family: var(--font-heading)"
+          >
+            <span data-count="98" data-suffix="%">0</span>
+          </div>
+          <p class="mt-1 text-[15px] font-medium text-[#899790]">
+            Client Satisfaction Rate
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- testimonials -->
+    <section class="max-w-[101rem] mx-auto px-5 sm:px-6 py-12 sm:py-16">
+      <div class="max-w-6xl mx-auto">
+        <!-- Top moving dotted line -->
+        <hr class="hr-dotted text-[#899790]/50" />
+
+        <div class="max-w-3xl mx-auto pt-16 pb-8 sm:pb-16">
+          <!-- Eyebrow -->
+          <div class="inline-flex items-center gap-3 mb-10">
+            <span
+              class="w-11 h-11 rounded-full bg-white grid place-items-center"
+            >
+              <i class="ph-fill ph-flower-lotus text-xl text-[#a3d68a]"></i>
+            </span>
+            <span class="text-[16px] font-medium text-black"
+              >What Clients Say</span
+            >
+          </div>
+
+          <!-- Quotes (stacked, one visible at a time) -->
+          <div id="tm-quotes" class="grid overflow-hidden pb-10 ">
+            <p
+              data-tm-quote
+              class="tm-item is-active col-start-1 row-start-1 text-2xl md:text-[32px] font-normal leading-[1.15] tracking-tight text-black"
+            >
+              “I used to feel overwhelmed by stress and anxiety, and it was
+              affecting every part of my life. With the support I received, I
+              gained valuable tools to manage my emotions and find inner peace.
+              I feel stronger, more focused!”
+            </p>
+
+            <p
+              data-tm-quote
+              class="tm-item col-start-1 row-start-1 text-2xl md:text-[40px] font-normal leading-[1.15] tracking-tight text-black"
+            >
+              “Testimonial text for the second person goes here. Replace this
+              with the real words from your patient.”
+            </p>
+
+            <p
+              data-tm-quote
+              class="tm-item col-start-1 row-start-1 text-2xl md:text-[40px] font-normal leading-[1.15] tracking-tight text-black"
+            >
+              “Testimonial text for the third person goes here. Replace this
+              with the real words from your patient.”
+            </p>
+
+            <p
+              data-tm-quote
+              class="tm-item col-start-1 row-start-1 text-2xl md:text-[40px] font-normal leading-[1.15] tracking-tight text-black"
+            >
+              “Testimonial text for the fourth person goes here. Replace this
+              with the real words from your patient.”
+            </p>
+          </div>
+
+          <!-- Avatars + name (left), button (right) -->
+          <div
+            class="flex flex-wrap items-center justify-between gap-x-8 gap-y-6"
+          >
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-4">
+              <!-- Avatars -->
+              <div
+                class="flex items-center gap-2.5"
+                role="tablist"
+                aria-label="Choose a testimonial"
+              >
+                <button
+                  data-tm-avatar
+                  type="button"
+                  role="tab"
+                  aria-label="Show testimonial 1"
+                  class="tm-avatar is-active w-12 h-12 rounded-2xl overflow-hidden bg-[#f4c6d4] shrink-0"
+                >
+                  <img
+                    src="./assets/client-1.jpg"
+                    alt="Marcus Kelly"
+                    class="w-full h-full object-cover"
+                  />
+                </button>
+                <button
+                  data-tm-avatar
+                  type="button"
+                  role="tab"
+                  aria-label="Show testimonial 2"
+                  class="tm-avatar w-12 h-12 rounded-2xl overflow-hidden bg-[#a9c8dc] shrink-0"
+                >
+                  <img
+                    src="./assets/client-2.jpg"
+                    alt="Second client"
+                    class="w-full h-full object-cover"
+                  />
+                </button>
+                <button
+                  data-tm-avatar
+                  type="button"
+                  role="tab"
+                  aria-label="Show testimonial 3"
+                  class="tm-avatar w-12 h-12 rounded-2xl overflow-hidden bg-[#a9c8dc] shrink-0"
+                >
+                  <img
+                    src="./assets/client-3.jpg"
+                    alt="Third client"
+                    class="w-full h-full object-cover"
+                  />
+                </button>
+                <button
+                  data-tm-avatar
+                  type="button"
+                  role="tab"
+                  aria-label="Show testimonial 4"
+                  class="tm-avatar w-12 h-12 rounded-2xl overflow-hidden bg-[#e8d9a8] shrink-0"
+                >
+                  <img
+                    src="./assets/client-4.jpg"
+                    alt="Fourth client"
+                    class="w-full h-full object-cover"
+                  />
+                </button>
+              </div>
+
+              <!-- Name + role (switches with the quote) -->
+              <div class="grid overflow-hidden">
+                <div
+                  data-tm-name
+                  class="tm-item is-active col-start-1 row-start-1"
+                >
+                  <div
+                    class="normal-case text-[20px] sm:text-[24px] font-thin leading-tight text-[#355244]"
+                    style="font-family: var(--font-heading)"
+                  >
+                    Marcus Kelly
+                  </div>
+                  <div class="text-[15px] sm:text-[16px] text-[#899790]">
+                    Civil Engineer
+                  </div>
+                </div>
+                <div data-tm-name class="tm-item col-start-1 row-start-1">
+                  <div
+                    class="normal-case text-[20px] sm:text-[24px] font-thin leading-tight text-[#355244]"
+                    style="font-family: var(--font-heading)"
+                  >
+                    Second Client
+                  </div>
+                  <div class="text-[15px] sm:text-[16px] text-[#899790]">
+                    Profession
+                  </div>
+                </div>
+                <div data-tm-name class="tm-item col-start-1 row-start-1">
+                  <div
+                    class="normal-case text-[20px] sm:text-[24px] font-thin leading-tight text-[#355244]"
+                    style="font-family: var(--font-heading)"
+                  >
+                    Third Client
+                  </div>
+                  <div class="text-[15px] sm:text-[16px] text-[#899790]">
+                    Profession
+                  </div>
+                </div>
+                <div data-tm-name class="tm-item col-start-1 row-start-1">
+                  <div
+                    class="normal-case text-[20px] sm:text-[24px] font-thin leading-tight text-[#355244]"
+                    style="font-family: var(--font-heading)"
+                  >
+                    Fourth Client
+                  </div>
+                  <div class="text-[15px] sm:text-[16px] text-[#899790]">
+                    Profession
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Button -->
+            <a href="/reviews.html" class="btn-primary btn-primary--sm">
+              <span class="btn-text">All Testimonials</span>
+              <span class="btn-icon">
+                <svg
+                  class="btn-arrow"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16M14 6l6 6-6 6" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <div class="mx-2">
+      <footer
+        class="max-w-[101rem] mx-auto my-4 md:my-6 rounded-[20px] relative overflow-hidden bg-[#355244] text-white"
+      >
+        <!-- Top photo that fades into solid green -->
+        <div
+          class="absolute inset-x-0 top-0 h-[560px] sm:h-[760px] pointer-events-none"
+        >
+          <img
+            src="./assets/contact.jpeg"
+            alt=""
+            class="w-full h-full object-cover object-top"
+          />
+          <div
+            class="absolute inset-0"
+            style="
+              background: linear-gradient(
+                to bottom,
+                rgba(53, 82, 68, 0.55) 0%,
+                rgba(53, 82, 68, 0.8) 55%,
+                #355244 100%
+              );
+            "
+          ></div>
+        </div>
+
+        <div class="relative z-10 max-w-[85rem] mx-auto px-5 sm:px-6">
+          <!-- BOOKING CTA -->
+          <div
+            class="pt-20 sm:pt-32 pb-20 sm:pb-32 text-center flex flex-col items-center"
+          >
+            <span class="text-[16px] font-medium text-[#ebd979] mb-4"
+              >Share. Understand. Heal.</span
+            >
+
+            <h2
+              class="normal-case max-w-3xl text-4xl sm:text-6xl lg:text-[76px] font-thin leading-[1.02] tracking-tight text-white mb-6"
+              style="font-family: var(--font-heading)"
+            >
+              Book a free 15-minute consultation today
+            </h2>
+
+            <p class="max-w-md text-[16px] leading-[1.55] text-white mb-8">
+              Psychotherapy is a profound experience that helps individuals make
+              lasting life changes.
+            </p>
+
+            <a href="/booking.html" class="btn-primary">
+              <span class="btn-text">Book Now</span>
+              <span class="btn-icon">
+                <svg
+                  class="btn-arrow"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16M14 6l6 6-6 6" />
+                </svg>
+              </span>
+            </a>
+          </div>
+
+          <!-- FOOTER MAIN -->
+          <hr class="hr-dotted text-[#899790]/60" />
+          <div
+            class="py-12 sm:py-16 grid gap-12 lg:grid-cols-[1fr_1.2fr_auto] lg:gap-16"
+          >
+            <!-- Logo + contact -->
+            <div class="flex flex-col justify-between gap-10">
+              <a href="/index.html" class="flex items-center gap-2.5 w-fit">
+                <i
+                  class="ph-fill ph-flower-lotus text-3xl sm:text-4xl text-[#a3d68a]"
+                ></i>
+                <span
+                  class="text-[24px] sm:text-[28px] font-semibold tracking-tight text-white leading-none"
+                  style="font-family: var(--font-heading)"
+                  >Psychiatrist In Nepal</span
+                >
+              </a>
+
+              <div>
+                <a
+                  href="tel:+9779800000000"
+                  class="block text-[28px] sm:text-[34px] font-medium text-[#ebd979] leading-tight hover:opacity-80 transition"
+                >
+                  +977 980 000 0000
+                </a>
+                <a
+                  href="mailto:hello@psychiatristinnepal.com"
+                  class="block mt-2 text-[18px] sm:text-[20px] text-white hover:text-[#a3d68a] transition"
+                >
+                  hello@psychiatristinnepal.com
+                </a>
+              </div>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="max-w-md">
+              <h3
+                class="normal-case text-[26px] sm:text-[36px] max-w-sm font-thin leading-[1.1] tracking-tight text-white mb-8 sm:mb-14"
+                style="font-family: var(--font-heading)"
+              >
+                Subscribe our newsletter <br />
+                to get latest updates
+              </h3>
+
+              <form
+                action="#"
+                method="post"
+                class="flex items-center gap-2 rounded-full border border-white/20 bg-white/5 p-1.5 pl-6 focus-within:border-white/50 transition"
+              >
+                <input
+                  type="email"
+                  required
+                  placeholder="Enter your email..."
+                  class="flex-1 min-w-0 bg-transparent text-[15px] text-white placeholder-white outline-none"
+                />
+                <button
+                  type="submit"
+                  aria-label="Subscribe"
+                  class="shrink-0 w-11 h-11 rounded-full bg-[#ebd979] text-black grid place-items-center transition-transform duration-300 hover:scale-105"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16M14 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </form>
+
+              <p class="mt-4 text-[16px] text-white/60">
+                By subscribing, you accept
+                <a
+                  href="/privacy.html"
+                  class="underline hover:text-white transition"
+                  >Privacy Policy</a
+                >
+              </p>
+            </div>
+
+            <!-- Links -->
+            <div
+              class="grid grid-cols-2 gap-x-12 sm:gap-x-16 gap-y-3 text-[16px] content-start"
+            >
+              <ul class="space-y-3.5">
+                <li>
+                  <a href="/index.html" class="hover:text-[#a3d68a] transition"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <a href="/about.html" class="hover:text-[#a3d68a] transition"
+                    >About</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/services.html"
+                    class="hover:text-[#a3d68a] transition"
+                    >Services</a
+                  >
+                </li>
+                <li>
+                  <a href="/blogs.html" class="hover:text-[#a3d68a] transition"
+                    >Blogs</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/contact.html"
+                    class="hover:text-[#a3d68a] transition"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+              <ul class="space-y-3.5">
+                <li>
+                  <a
+                    href="/index.html#testimonials"
+                    class="hover:text-[#a3d68a] transition"
+                    >Testimonials</a
+                  >
+                </li>
+                <li>
+                  <a href="/faqs.html" class="hover:text-[#a3d68a] transition"
+                    >FAQs</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/booking.html"
+                    class="hover:text-[#a3d68a] transition"
+                    >Book Appointment</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/privacy.html"
+                    class="hover:text-[#a3d68a] transition"
+                    >Privacy Policy</a
+                  >
+                </li>
+                <li>
+                  <a href="/terms.html" class="hover:text-[#a3d68a] transition"
+                    >Terms</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!--  BOTTOM BAR -->
+          <hr class="hr-dotted text-[#899790]/60" />
+          <div
+            class="py-6 sm:py-8 flex flex-col items-center gap-6 text-center lg:grid lg:grid-cols-3 lg:items-center lg:text-left"
+          >
+            <!-- Left: copyright -->
+            <p class="text-[15px] text-white/70 lg:justify-self-start">
+              © 2026 <span class="text-white">Dr. Kenison Shrestha</span>. All
+              rights reserved.
+            </p>
+
+            <!-- Center: social -->
+            <div class="flex items-center gap-2.5 lg:justify-self-center">
+              <a
+                href="#"
+                aria-label="Instagram"
+                class="w-12 h-12 rounded-full bg-white/10 grid place-items-center text-xl text-white/70 hover:bg-[#ebd979] hover:text-black transition"
+              >
+                <i class="ph ph-instagram-logo"></i>
+              </a>
+              <a
+                href="#"
+                aria-label="X"
+                class="w-12 h-12 rounded-full bg-white/10 grid place-items-center text-xl text-white/70 hover:bg-[#ebd979] hover:text-black transition"
+              >
+                <i class="ph ph-x-logo"></i>
+              </a>
+              <a
+                href="#"
+                aria-label="YouTube"
+                class="w-12 h-12 rounded-full bg-white/10 grid place-items-center text-xl text-white/70 hover:bg-[#ebd979] hover:text-black transition"
+              >
+                <i class="ph-fill ph-youtube-logo"></i>
+              </a>
+              <a
+                href="#"
+                aria-label="Facebook"
+                class="w-12 h-12 rounded-full bg-white/10 grid place-items-center text-xl text-white/70 hover:bg-[#ebd979] hover:text-black transition"
+              >
+                <i class="ph-fill ph-facebook-logo"></i>
+              </a>
+            </div>
+
+            <!-- Right: developed by -->
+            <div class="lg:justify-self-end">
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener"
+                class="flex items-center gap-3 text-[14px] text-white/70 hover:text-white transition"
+              >
+                <span>Developed by</span>
+                <img
+                  src="./assets/White-Logo.png"
+                  alt="Developer"
+                  class="h-7 w-auto object-contain"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Back to top -->
+    <button
+      id="back-to-top"
+      type="button"
+      aria-label="Back to top"
+      class="fixed bottom-5 right-5 z-40 w-12 h-12 rounded-xl bg-[#a3d68a] text-[#355244] grid place-items-center shadow-lg opacity-0 pointer-events-none translate-y-3 transition-all duration-300"
+    >
+      <i class="ph-bold ph-arrow-up text-xl"></i>
+    </button>
+
+    <!-- scripts -->
+    <script src="./scripts/menu.js"></script>
+    <script src="./scripts/index.js"></script>
+    <script src="./scripts/testimonials.js"></script>
+  </body>
+</html>
