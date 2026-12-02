@@ -1,6 +1,7 @@
 /* ================================
    LT Museum (@font-face)
    ================================ */
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
 @font-face {
   font-family: "LTMuseum";
   src: url("./assets/fonts/LTMuseum-Light.ttf") format("truetype");
@@ -209,29 +210,48 @@
    ================================ */
 :root {
   --font-heading: "LTMuseum", Georgia, serif;
-  --font-body: "Switzer", -apple-system, BlinkMacSystemFont, sans-serif;
-
+  --font-body: "Lato", sans-serif;
   --color-title: #355244;
   --color-subheading: #899790;
   --color-bg-blue: #deecf0;
   --color-bg-cream: #f9f5ef;
 }
 
-html,
+html {
+  min-height: 100%;
+}
+
 body {
+  margin: 0;
   font-family: var(--font-body);
   min-height: 100vh;
   background-color: #f9f5ef;
-  background-image: linear-gradient(
-    160deg,
-    #deecf0 0%,
-    #f9f5ef 20%,
-    #deecf0 40%,
-    #f9f5ef 60%,
-    #deecf0 80%,
-    #f9f5ef 100%
-  );
+  background-image:
+    radial-gradient(
+      ellipse 70% 30% at 50% 0%,
+      #a9cfdc 0%,
+      #c3dfe8 35%,
+      rgba(225, 236, 240, 0) 100%
+    ),
+    radial-gradient(
+      ellipse 70% 28% at 50% 50%,
+      #b4d6e2 0%,
+      #cfe5ec 35%,
+      rgba(225, 236, 240, 0) 100%
+    ),
+    linear-gradient(
+      180deg,
+      #f9f5ef 0%,
+      #e9efee 15%,
+      #ffffff 30%,
+      #f0f2ee 45%,
+      #eaf0ee 60%,
+      #ffffff 75%,
+      #e1edef 90%,
+      #f9f5ef 100%
+    );
   background-repeat: no-repeat;
+  background-size: 100% 100%;
   background-attachment: scroll;
 }
 
